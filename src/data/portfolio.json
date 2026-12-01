@@ -9,6 +9,25 @@
   },
   "projects": [
     {
+      "id": "greenboard",
+      "title": "GreenBoard",
+      "description": "A platform for selling personalized PCBs. Supports user-uploaded Gerber files.",
+      "tech": [
+        "Next.js",
+        "Resend Email API",
+        "Tailwind",
+        "React"
+      ],
+      "image": "/images/greenboard-v2.png",
+      "featured": true,
+      "links": [
+        {
+          "name": "Live",
+          "href": "https://greenboard.tn"
+        }
+      ]
+    },
+    {
       "id": "duxviewer",
       "title": "DuxViewer",
       "description": "An offline, read-only desktop viewer for PDF, Word, Excel, and CSV files on Linux and Windows, built with Rust and GPUI.",
@@ -30,25 +49,6 @@
         {
           "name": "Download",
           "href": "https://github.com/bouajilaProg/duxviewer/releases/latest"
-        }
-      ]
-    },
-    {
-      "id": "greenboard",
-      "title": "GreenBoard",
-      "description": "A platform for selling personalized PCBs. Supports user-uploaded Gerber files.",
-      "tech": [
-        "Next.js",
-        "Resend Email API",
-        "Tailwind",
-        "React"
-      ],
-      "image": "/images/greenboard-v2.png",
-      "featured": true,
-      "links": [
-        {
-          "name": "Live",
-          "href": "https://greenboard.tn"
         }
       ]
     },
