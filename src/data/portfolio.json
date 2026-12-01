@@ -9,6 +9,31 @@
   },
   "projects": [
     {
+      "id": "duxviewer",
+      "title": "DuxViewer",
+      "description": "An offline, read-only desktop viewer for PDF, Word, Excel, and CSV files on Linux and Windows, built with Rust and GPUI.",
+      "tech": [
+        "Rust",
+        "GPUI"
+      ],
+      "image": "/images/duxviewer.webp",
+      "featured": true,
+      "links": [
+        {
+          "name": "Live",
+          "href": "https://bouajilaprog.github.io/duxviewer/"
+        },
+        {
+          "name": "GitHub",
+          "href": "https://github.com/bouajilaProg/duxviewer"
+        },
+        {
+          "name": "Download",
+          "href": "https://github.com/bouajilaProg/duxviewer/releases/latest"
+        }
+      ]
+    },
+    {
       "id": "greenboard",
       "title": "GreenBoard",
       "description": "A platform for selling personalized PCBs. Supports user-uploaded Gerber files.",

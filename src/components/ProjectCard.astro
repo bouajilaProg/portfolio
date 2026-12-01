@@ -18,9 +18,10 @@ const destinations = project.links.map(link => {
   const source = /github|repo/i.test(link.name);
   const docs = /doc/i.test(link.name);
   const packageLink = /pypi/i.test(link.name);
-  const icon: 'github' | 'book' | 'package' | 'globe' = source ? 'github' : docs ? 'book' : packageLink ? 'package' : 'globe';
-  const label = source ? 'Source code' : docs ? 'Documentation' : packageLink ? 'Python package' : 'Live website';
-  const tooltip = source || docs || packageLink ? label : link.href;
+  const download = /download/i.test(link.name);
+  const icon: 'github' | 'book' | 'package' | 'globe' | 'download' = download ? 'download' : source ? 'github' : docs ? 'book' : packageLink ? 'package' : 'globe';
+  const label = download ? 'Download' : source ? 'Source code' : docs ? 'Documentation' : packageLink ? 'Python package' : 'Live website';
+  const tooltip = source || docs || packageLink || download ? label : link.href;
   return { ...link, icon, label, tooltip };
 });
 ---
