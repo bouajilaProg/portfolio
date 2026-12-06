@@ -30,7 +30,7 @@
     {
       "id": "duxviewer",
       "title": "DuxViewer",
-      "description": "An offline, read-only desktop viewer for PDF, Word, Excel, and CSV files on Linux and Windows, built with Rust and GPUI.",
+      "description": "A native, read-only document viewer for Linux and Windows, built with Rust and GPUI. Open PDF, Word, Excel, CSV, Markdown, and TXT files offline, with search and text selection.",
       "tech": [
         "Rust",
         "GPUI"
