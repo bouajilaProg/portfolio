@@ -16,7 +16,7 @@
         "Astro",
         "Tailwind CSS"
       ],
-      "image": null,
+      "image": "/images/zertalabs.webp",
       "featured": true,
       "links": [
         {
@@ -32,7 +32,7 @@
       "tech": [
         "Astro"
       ],
-      "image": null,
+      "image": "/images/gomyrobot.webp",
       "featured": true,
       "links": [
         {
@@ -48,7 +48,7 @@
       "tech": [
         "Astro"
       ],
-      "image": null,
+      "image": "/images/appicate.webp",
       "featured": true,
       "links": [
         {
