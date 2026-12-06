@@ -3,11 +3,60 @@
     "name": "Mohamed Yessine Bouajila",
     "title": "Founder & Full-Stack Developer",
     "bio": "I'm Yessine, a founder and full-stack developer from Tunisia. I founded Appicate and ZertaLabs, where I build software, websites, and web applications. I enjoy open-source software and solving practical problems through code.",
-    "email": "bouajila.med.yessine@gmail.com",
+    "email": "me@bouajila.com",
     "github": "https://github.com/bouajilaProg",
     "linkedin": "https://www.linkedin.com/in/mohamed-yessine-bouajila/"
   },
   "projects": [
+    {
+      "id": "zertalabs",
+      "title": "ZertaLabs",
+      "description": "Website for an independent Tunisian software studio that builds websites, online stores, and web applications.",
+      "tech": [
+        "Astro",
+        "Tailwind CSS"
+      ],
+      "image": null,
+      "featured": true,
+      "links": [
+        {
+          "name": "Live",
+          "href": "https://zertalabs.com/"
+        }
+      ]
+    },
+    {
+      "id": "gomyrobot",
+      "title": "GoMyRobot",
+      "description": "Company website and product catalog for a space technology company focused on spacecraft interoperability, autonomy, and servicing.",
+      "tech": [
+        "Astro"
+      ],
+      "image": null,
+      "featured": true,
+      "links": [
+        {
+          "name": "Live",
+          "href": "https://gomyrobot.com/"
+        }
+      ]
+    },
+    {
+      "id": "appicate",
+      "title": "Appicate",
+      "description": "Company website showcasing Appicate’s custom software, AI, and data services.",
+      "tech": [
+        "Astro"
+      ],
+      "image": null,
+      "featured": true,
+      "links": [
+        {
+          "name": "Live",
+          "href": "https://appicate.com/"
+        }
+      ]
+    },
     {
       "id": "greenboard",
       "title": "GreenBoard",
@@ -86,7 +135,7 @@
         "cloudflare R2"
       ],
       "image": "/images/bouajila-cms.png",
-      "featured": true,
+      "featured": false,
       "links": []
     },
     {
@@ -142,7 +191,7 @@
         "PDF Generation"
       ],
       "image": null,
-      "featured": true,
+      "featured": false,
       "links": [
         {
           "name": "GitHub",
