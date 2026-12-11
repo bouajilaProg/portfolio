@@ -394,21 +394,21 @@
       "title": "TEK-UP University",
       "subtitle": "Engineering Degree in Cybersecurity",
       "date": "2026 - Present",
-      "description": "Studying systems and network security, ethical hacking, and secure software engineering.",
+      "description": "Studying systems and network security, ethical hacking, and secure software engineering. Coursework covers threat modeling, vulnerability assessment, cryptography, and defensive security practices.",
       "tags": []
     },
     {
       "title": "Higher Institute of Mathematics & Computer Science (ISIMM)",
       "subtitle": "Master's in Computer Science",
       "date": "2025 - Present",
-      "description": "Specializing in advanced software engineering, distributed systems, and architectural patterns.",
+      "description": "Specializing in advanced software engineering, distributed systems, and architectural patterns. The program emphasizes scalable system design, software quality, and applied research.",
       "tags": []
     },
     {
       "title": "Higher Institute of Mathematics & Computer Science (ISIMM)",
       "subtitle": "Bachelor of Science in Computer Science",
       "date": "2022 - 2025",
-      "description": "Foundational study of software engineering, algorithms, databases, and networking.",
+      "description": "Foundational study of software engineering, algorithms, databases, and networking. Built a strong base in data structures, operating systems, and object-oriented programming while leading student development initiatives.",
       "tags": [
         "president of the Development Club",
         "Data Structures and Algorithms"
@@ -418,7 +418,7 @@
       "title": "Habib Thameur High School",
       "subtitle": "Baccalaureate in Computer Science",
       "date": "2022",
-      "description": "Initial focus on mathematics and computer science fundamentals.",
+      "description": "Initial focus on mathematics and computer science fundamentals. Developed an early interest in programming and game development before pursuing a degree in computer science.",
       "tags": [
         "Completed with strong results",
         "Game Developer"
