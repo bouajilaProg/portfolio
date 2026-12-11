@@ -9,6 +9,84 @@
   },
   "projects": [
     {
+      "id": "orange-smart-batteries",
+      "title": "Orange Smart Batteries",
+      "description": "AI-powered predictive maintenance platform for telecom battery systems that monitors health and catches failures before they cause outages. Built during an internship at Orange Digital Center.",
+      "tech": [
+        "Angular",
+        "NestJS",
+        "Tailwind CSS",
+        "Drizzle",
+        "PostgreSQL",
+        "Docker",
+        "AWS"
+      ],
+      "image": "/images/orange-smart-batteries.webp",
+      "featured": true,
+      "links": []
+    },
+    {
+      "id": "autoresume",
+      "title": "AutoResume",
+      "description": "A data-driven resume manager that generates LaTeX-quality PDFs from a single source of truth using Typst.",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Typst",
+        "Zod"
+      ],
+      "image": "/images/autoresume.png",
+      "featured": true,
+      "links": [
+        {
+          "name": "GitHub",
+          "href": "https://github.com/bouajilaProg/auto-resume"
+        }
+      ]
+    },
+    {
+      "id": "appicate",
+      "title": "Appicate",
+      "description": "Company website showcasing Appicate\u2019s custom software, AI, and data services.",
+      "tech": [
+        "Astro"
+      ],
+      "image": "/images/appicate.webp",
+      "featured": true,
+      "links": [
+        {
+          "name": "Live",
+          "href": "https://appicate.com/"
+        }
+      ]
+    },
+    {
+      "id": "duxviewer",
+      "title": "DuxViewer",
+      "description": "A fast, native document viewer built with Rust and GPUI. Opens PDF, Word, Excel, CSV and Markdown files instantly.",
+      "tech": [
+        "Rust",
+        "GPUI"
+      ],
+      "image": "/images/duxviewer.webp",
+      "featured": true,
+      "links": [
+        {
+          "name": "Live",
+          "href": "https://bouajilaprog.github.io/duxviewer/"
+        },
+        {
+          "name": "GitHub",
+          "href": "https://github.com/bouajilaProg/duxviewer"
+        },
+        {
+          "name": "Download",
+          "href": "https://github.com/bouajilaProg/duxviewer/releases/latest"
+        }
+      ]
+    },
+    {
       "id": "zertalabs",
       "title": "ZertaLabs",
       "description": "Website for an independent Tunisian software studio that builds websites, online stores, and web applications.",
@@ -42,22 +120,6 @@
       ]
     },
     {
-      "id": "appicate",
-      "title": "Appicate",
-      "description": "Company website showcasing Appicate’s custom software, AI, and data services.",
-      "tech": [
-        "Astro"
-      ],
-      "image": "/images/appicate.webp",
-      "featured": true,
-      "links": [
-        {
-          "name": "Live",
-          "href": "https://appicate.com/"
-        }
-      ]
-    },
-    {
       "id": "greenboard",
       "title": "GreenBoard",
       "description": "A platform for selling personalized PCBs. Supports user-uploaded Gerber files.",
@@ -73,51 +135,6 @@
         {
           "name": "Live",
           "href": "https://greenboard.tn"
-        }
-      ]
-    },
-    {
-      "id": "duxviewer",
-      "title": "DuxViewer",
-      "description": "A native, read-only document viewer for Linux and Windows, built with Rust and GPUI. Open PDF, Word, Excel, CSV, Markdown, and TXT files offline, with search and text selection.",
-      "tech": [
-        "Rust",
-        "GPUI"
-      ],
-      "image": "/images/duxviewer.webp",
-      "featured": true,
-      "links": [
-        {
-          "name": "Live",
-          "href": "https://bouajilaprog.github.io/duxviewer/"
-        },
-        {
-          "name": "GitHub",
-          "href": "https://github.com/bouajilaProg/duxviewer"
-        },
-        {
-          "name": "Download",
-          "href": "https://github.com/bouajilaProg/duxviewer/releases/latest"
-        }
-      ]
-    },
-    {
-      "id": "autoresume",
-      "title": "AutoResume",
-      "description": "A data-driven resume manager that generates LaTeX-quality PDFs from a single source of truth using Typst.",
-      "tech": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Typst",
-        "Zod"
-      ],
-      "image": "/images/autoresume.png",
-      "featured": true,
-      "links": [
-        {
-          "name": "GitHub",
-          "href": "https://github.com/bouajilaProg/auto-resume"
         }
       ]
     },
@@ -337,11 +354,16 @@
       "title": "Full-Stack Web Developer",
       "subtitle": "Orange Digital Center",
       "date": "Jul 2026 - Sep 2026",
-      "description": "Developed Orange Smart Batteries, an AI-powered platform that predicts telecom battery failures, monitors battery health, and automates maintenance operations.",
+      "description": "Developed Orange Smart Batteries, an AI-powered platform that predicts telecom battery failures, monitors battery health, and automates maintenance operations. Implemented a CI/CD pipeline with Woodpecker CI across nightly and staging environments, and worked directly with clients to gather business requirements.",
       "tags": [
         "NestJS",
         "Angular",
-        "Tailwind CSS"
+        "Tailwind CSS",
+        "Drizzle",
+        "PostgreSQL",
+        "Docker",
+        "AWS",
+        "Woodpecker CI"
       ]
     },
     {
